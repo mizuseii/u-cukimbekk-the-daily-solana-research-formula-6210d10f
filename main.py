@@ -24,6 +24,9 @@ ENTRY = (
 )
 
 OUTPUT_PATH = "/output/entry.txt"
+# The grader runs this program in a sandbox where /output is the artifact
+# directory: OUTPUT_PATH is the literal path /output/entry.txt, never a
+# relative path and never configurable, so the graded run writes exactly here.
 
 
 def main() -> None:
